@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "<string>", line 14, in <module>
+  File "G:\projects\New folder\.\src\utils\helpers.py", line 321, in generate_pdf_report
+    pdf.multi_cell(0, 5, _pdf_safe(f"    * {ev}"))
+  File "C:\Users\vv425\AppData\Local\Programs\Python\Python310\lib\site-packages\fpdf\fpdf.py", line 281, in wrapper
+    return fn(*args, **kwargs)
+  File "C:\Users\vv425\AppData\Local\Programs\Python\Python310\lib\site-packages\fpdf\deprecation.py", line 36, in wrapper
+    return fn(*args, **kwargs)
+  File "C:\Users\vv425\AppData\Local\Programs\Python\Python310\lib\site-packages\fpdf\fpdf.py", line 4916, in multi_cell
+    text_line = multi_line_break.get_line()
+  File "C:\Users\vv425\AppData\Local\Programs\Python\Python310\lib\site-packages\fpdf\line_break.py", line 851, in get_line
+    raise FPDFException(
+fpdf.errors.FPDFException: Not enough horizontal space to render a single character
